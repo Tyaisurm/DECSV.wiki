@@ -8,6 +8,6 @@ Collect Logs -button in About-window if possible. New folder with logs is genera
 ### There is a JavaScript error popup
 Take a screenshot of the error message, and collect the application's log file. Once you have done this, send them as attachments to contact.decsv@gmail.com
 ### Application won't start / won't respond (no error popup)
-Send application's log file and brief description of the situation to contact.decsv@gmail.com
+Try closing the application, or shutting it down from task manager, and restart it. If the problem persists, send application's log file and brief description of the situation to contact.decsv@gmail.com
 ### UI elements are acting weirdly
 The UI elements are made to work beyond a certain resolution, and might act strangely otherwise. Try changing window size and/or screen resolution to see if that helps. If that doesn't work, send a screenshot and application's log file as attachments to contact.decsv@gmail.com
