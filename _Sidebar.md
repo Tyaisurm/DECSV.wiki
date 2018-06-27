@@ -1,10 +1,12 @@
 # Overview
 [[Home]]
 
+# Instructions
+
 [[Getting Started]]
 
-# Other
+[[Basic Usage]]
 
-[[Analysis and diagnostics]]
+# Other
 
 [[Troubleshooting]]
