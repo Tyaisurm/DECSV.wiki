@@ -12,4 +12,4 @@ Try closing the application, or shutting it down from task manager, and restart 
 ### UI elements are acting weirdly
 The UI elements are made to work beyond a certain resolution, and might act strangely otherwise. Try changing window size and/or screen resolution to see if that helps. If that doesn't work, send a screenshot and application's log file as attachments to contact.decsv@gmail.com
 ### Updating fails (or says "no updates" when there is new version available)
-Remove the application and reinstall it from [here](https://github.com/Tyaisurm/DECSV/releases)
+Remove the application and install latest release from [this link](https://github.com/Tyaisurm/DECSV/releases). If there are other problems, contact contact.decsv@gmail.com
