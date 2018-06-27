@@ -3,7 +3,7 @@ Here are some tips how to handle problematic situations. In case if you are unab
 ## Collecting application's log file
 Collect Logs -button in About-window if possible. New folder with logs is generated on your desktop. If the program won't answer, the location of file is at `%AppData%/Roaming/*program*/log.log`.
 ## Taking screenshot
-`Win + PrtSc(or Print Screen)` on PC allows you to take screenshot, that is saved to you default "Pictures" location, under "Screenshots" folder. On Mac, press `Shift-Command (⌘)-3`. Screenshot should be now saved on your desktop.
+`Win + PrtSc(or Print Screen)` on PC allows you to take screenshot, that is saved to you default "Pictures" location, under "Screenshots" folder. On Mac, press `Shift + Command (⌘)-3`. Screenshot should be now saved on your desktop.
 ## Most common errors
 ### There is a JavaScript error popup
 Take a screenshot of the error message, and collect the application's log file. Once you have done this, send them as attachments to contact.decsv@gmail.com
