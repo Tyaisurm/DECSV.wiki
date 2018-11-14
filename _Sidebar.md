@@ -12,3 +12,5 @@
 [[Troubleshooting]]
 
 [[LERT Instructions]]
+
+[[LERT Survey Translations]]
