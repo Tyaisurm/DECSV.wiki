@@ -2,7 +2,7 @@ Only specific LERTs are usable with the SLIPPS Teacher Tool, so here are some in
 # Google Forms, by Google
 **Please notice, that you will need a Google account in order to copy the templates below!**
 
-SLIPPS Survey is available in the following languages:
+Survey, the SLIPPS Learning Event Recording Tool (SLERT) is available in the following languages:
 * [English v1.0.0](https://docs.google.com/forms/d/1U651inJ0s5ODsMtEJ95sHy1Vnufz2h1CeWA1ox2LD3k/copy)
 * [Spanish v1.0.0](https://docs.google.com/forms/d/1VAoHbZ36LygySUc06oUFylt-kyogF8WIuUJWVKpcED4/copy)
 
