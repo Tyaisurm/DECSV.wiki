@@ -4,3 +4,4 @@ Survey template translation files below can be used to collect alternative langu
 * [SLIPPS Survey Template 1.0.0 for Translations (.xlsx)](https://github.com/Tyaisurm/DECSV/raw/master/translation_documents/SLIPPS_SURVEY_BASE_v1.0.0_LANG.xlsx)
 ## Current translations (Templates available under 'LERT Instructions')
 * English 1.0.0
+* Spanish 1.0.0
