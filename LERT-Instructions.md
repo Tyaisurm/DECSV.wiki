@@ -3,7 +3,8 @@ Only specific LERTs are usable with the SLIPPS Teacher Tool, so here are some in
 **Please notice, that you will need a Google account in order to copy the templates below!**
 
 SLIPPS Survey is available in the following languages:
-* [English v.1.0.0](https://docs.google.com/forms/d/1U651inJ0s5ODsMtEJ95sHy1Vnufz2h1CeWA1ox2LD3k/copy)
+* [English v1.0.0](https://docs.google.com/forms/d/1U651inJ0s5ODsMtEJ95sHy1Vnufz2h1CeWA1ox2LD3k/copy)
+* [Spanish v1.0.0](https://docs.google.com/forms/d/1VAoHbZ36LygySUc06oUFylt-kyogF8WIuUJWVKpcED4/copy)
 
 Templates will be saved in the root of user's Google Drive.
 Other languages will be made available, as translations are being made or requested.
