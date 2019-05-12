@@ -1,4 +1,4 @@
-Only specific LERTs are usable with the SLIPPS Teacher Tool, so here are some instructions how to use few of them.
+Only specific LERTs are usable with the SLIPPS Teacher Tool, so here are some instructions how to use them.
 # Google Forms, by Google
 **Please notice, that you will need a Google account in order to copy the templates below!**
 
@@ -9,11 +9,10 @@ Survey, the SLIPPS Learning Event Recording Tool (SLERT) is available in the fol
 Templates will be saved in the root of user's Google Drive.
 Other languages will be made available, as translations are being made or requested.
 
-**For Google Forms survey exports to be usable, usage of AddOn is required for export of CSV files containing survey responses in proper format.** [Custom CSV Export](https://chrome.google.com/webstore/detail/custom-csv-export/peapciobfmmngihmjppnbggnifjcpkci) for Google Forms is needed for this. Default settings are used. This AddOn needs access to user's Drive in order to create new folder and to write survey responses in it.
+**For Google Forms survey exports to be usable, usage of add-on is required for export of CSV files containing survey responses in proper format.** [Custom CSV Export](https://chrome.google.com/webstore/detail/custom-csv-export/peapciobfmmngihmjppnbggnifjcpkci) for Google Forms is needed for this. Default settings are used. This AddOn needs access to user's Drive in order to create new folder and to write survey responses in it.
 ## Steps to use:
-1. step 1 
-2. step 2
-# Webropol, by Webropol Oy
-Text work-in-progress
-# Online surveys, by Jisc
-Text work-in-progress
+1. Create your own copy of a Google Forms template by using links provided above
+2. Install 'Custom CSV Export' add-on for Google Forms from G Suite Marketplace.
+3. Collect responses by using the Forms survey
+4. Export responses with 'Custom CSV Export' by using **default settings**
+5. Download file and import it into SLIPPS Teacher Tool (Instructions on another page)
