@@ -15,7 +15,7 @@ Other languages will be made available, as translations are being made or reques
 
 * [Google Chrome Web Store](https://chrome.google.com/webstore/detail/custom-csv-export/peapciobfmmngihmjppnbggnifjcpkci) (Google users)
 
-* [G-Suite Marketplace](https://gsuite.google.com/marketplace/app/appname/939838731734) (G-Suite users)
+* G-Suite Marketplace (G-Suite users) *NOT FUNCTIONING, USE THE ONE ABOVE*
 
 This add-on for Google Forms is needed for this. **Default settings are used.** View [Privacy Policy](https://tyaisurm.github.io/apps/ccsve.html) for more information regarding what permissions the add-on requests to function.
 
