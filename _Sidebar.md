@@ -1,7 +1,7 @@
 # Overview
 [[Home]]
 
-# Instructions
+# Teacher Tool
 
 [[Getting Started]]
 
