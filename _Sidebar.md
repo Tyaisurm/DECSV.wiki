@@ -7,10 +7,12 @@
 
 [[Basic Usage]]
 
-# Other
-
-[[Troubleshooting]]
+# LERT
 
 [[LERT Instructions]]
 
 [[LERT Survey Translations]]
+
+# Troubleshooting
+
+[[Troubleshooting]]
