@@ -1,5 +1,5 @@
 # Welcome to the SLIPPS Teacher Tool wiki
-Here in this wiki you can find more information about the installation, usage, and troubleshooting instructions.
+From this wiki you can find information regarding the installation, usage, and troubleshooting of the SLIPPS Teacher Tool. Instructions regarding survey data collection is also included in the wiki.
 
 # Known issues
 * As of now, versions under 4.x.x are out of date, and do not work properly
