@@ -5,7 +5,17 @@
 
 [[Getting Started]]
 
-[[Basic Usage]]
+[[Create, Open, or Close Project]]
+
+[[Importing Files]]
+
+[[Edit View]]
+
+[[Exporting]]
+
+[[Application Settings]]
+
+[[Updating Application]]
 
 # LERT
 
