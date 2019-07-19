@@ -7,3 +7,6 @@ You’re then prompted to give the name you’d wish to give to the project. As 
 When you open the Teacher Tool, you can search for existing projects to be opened by clicking “Open project” button (with a folder as an icon) in the start view. You can also open an existing project by simply opening a project file when Teacher Tool is installed. Project files use ‘decsv’ as a file extension and are automatically tied to the application upon install.
 
 If there are some problems with the project you’re trying to open, Teacher Tool will notify about it. If everything is fine, you should be able to open the project without errors.
+
+# Closing a project
+The button to close currently open project so that another may be opened can be found from top navigation bar as “Close project”-button. If you have unsaved changes, you’ll be prompted to save.
