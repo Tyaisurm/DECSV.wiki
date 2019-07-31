@@ -26,3 +26,13 @@ This add-on for Google Forms is required. **Default settings are used.** View [P
 3. Collect responses by using the Forms survey
 4. Export responses with 'Custom CSV Export' by using _**default settings**_
 5. Download file and import it into SLIPPS Teacher Tool (Instructions on another page)
+
+# Do you want to send copies of answers to participants?
+If so, you can change this from **Settings** of the Google Forms survey form. Here's how you can do it:
+1. Open a form you'd wish to edit, if you don't have it open already
+2. Click cogwheel icon on top right corner of the edit view
+3. Select **'General'** tab, if not already selected
+4. Select **'Collect email addresses'**. This is required to send copies of responses.
+5. Select **'Response receipts'**
+6. Select whether you'd wish participants to receive copies either **1) on request**, or **2) always**
+7. Click **'Save'** to keep these changes, found on the bottom right corner
