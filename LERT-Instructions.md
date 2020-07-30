@@ -3,8 +3,8 @@ Only specific LERTs (Learning Event Recording Tools) are usable with the SLIPPS 
 **Please notice, that you will need a Google account in order to copy the templates below!**
 
 Survey, the SLIPPS Learning Event Recording Tool (SLERT) is available in the following languages:
-* [English v1.0.0](https://docs.google.com/forms/d/1U651inJ0s5ODsMtEJ95sHy1Vnufz2h1CeWA1ox2LD3k/copy)
-* [Spanish v1.0.0](https://docs.google.com/forms/d/1VAoHbZ36LygySUc06oUFylt-kyogF8WIuUJWVKpcED4/copy)
+* English v1.0.0 (link missing)
+* Spanish v1.0.0 (link missing)
 
 Templates will be saved in the root of user's Google Drive.
 Other languages will be made available, as translations are being made or requested.
@@ -13,9 +13,9 @@ Other languages will be made available, as translations are being made or reques
 
 'Custom CSV Export' add-on is available from:
 
-* [Google Chrome Web Store](https://chrome.google.com/webstore/detail/custom-csv-export/peapciobfmmngihmjppnbggnifjcpkci) (Google users)
+* Google Chrome Web Store (Google users) ***CWS no longer provides add-ons for G-Suite***
 
-* G-Suite Marketplace (G-Suite users) ***NOT FUNCTIONING, USE THE ONE ABOVE***
+* G-Suite Marketplace (G-Suite users) ***LINK NOT AVAILABLE***
 
 This add-on for Google Forms is required. **Default settings are used.** View [Privacy Policy](https://tyaisurm.github.io/apps/ccsve.html) for more information regarding what permissions the add-on requests to function.
 
