@@ -1,1 +1,1 @@
-Need help? Have questions? Contact contact.decsv@gmail.com
+Need help? Have questions? Contact {email link removed}
